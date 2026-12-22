@@ -1,0 +1,9 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html",
+    "Server": "CloudFront",
+    "X-Px-Blocked": "1"
+  },
+  "source": "Real capture, 2026-12-18: GET https://www.zillow.com/homes/for_sale/New-York,-NY_rb/ with Accept: text/html. Body unchanged; headers trimmed. See tests/fixtures/README.md."
+}

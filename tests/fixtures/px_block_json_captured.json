@@ -1,0 +1,9 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "application/json",
+    "Server": "CloudFront",
+    "X-Px-Blocked": "1"
+  },
+  "source": "Real capture, 2026-12-18: same URL with Accept: application/json (HUMAN's Advanced Blocking Response). Body unchanged; headers trimmed."
+}

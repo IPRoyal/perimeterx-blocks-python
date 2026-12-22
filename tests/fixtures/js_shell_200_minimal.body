@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html><head><title>Shell</title></head>
+<body><div id="app">Loading</div>
+<script>
+  setTimeout(function () {
+    document.getElementById('app').textContent = ['Product', 'list'].join(' ');
+  }, 50);
+</script>
+</body></html>

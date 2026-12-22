@@ -1,0 +1,8 @@
+{
+  "status": 429,
+  "headers": {
+    "Content-Type": "text/plain",
+    "Retry-After": "12"
+  },
+  "source": "Hand-built: a plain 429 from a site's own rate limiter, with Retry-After in seconds. No HUMAN marker."
+}

@@ -1,0 +1,7 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html"
+  },
+  "source": "Hand-built: a 403 with no HUMAN marker."
+}

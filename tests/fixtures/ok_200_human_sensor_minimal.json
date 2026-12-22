@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Set-Cookie": "_pxhd=example-value; path=/; SameSite=Lax"
+  },
+  "source": "Hand-built: a normal page on a site that uses HUMAN. _pxhd is set by the server (HUMAN docs: Use of cookies & web storage) and the page loads the sensor. Not a block."
+}

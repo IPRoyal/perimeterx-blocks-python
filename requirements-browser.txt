@@ -1,0 +1,3 @@
+# Optional: only for px_browser.py and examples/render_if_needed.py.
+# After installing, get the browser: python -m playwright install chromium
+playwright==1.66.0

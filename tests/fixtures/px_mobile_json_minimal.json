@@ -1,0 +1,7 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "source": "Hand-built from HUMAN's enforcer source: the JSON block sent when the token comes in a header (mobile SDKs), with action, uuid, vid, appId, page (base64) and collectorUrl. All values made up."
+}

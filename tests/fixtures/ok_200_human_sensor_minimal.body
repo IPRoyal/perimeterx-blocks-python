@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html><head><title>Products</title>
+<script>window._pxAppId = 'PXexample1';</script>
+<script src="/example1/init.js" async></script>
+</head><body><h1>Products</h1><p>Product list</p></body></html>

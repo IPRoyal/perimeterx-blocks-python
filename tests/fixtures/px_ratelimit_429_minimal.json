@@ -1,0 +1,7 @@
+{
+  "status": 429,
+  "headers": {
+    "Content-Type": "text/html"
+  },
+  "source": "Hand-built from HUMAN's rate limit template (perimeterx-java-sdk templates/ratelimit.mustache; DefaultBlockHandler sends 429 for the rate limit action)."
+}

@@ -1,0 +1,7 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html"
+  },
+  "source": "Hand-built: the block page markers from HUMAN's block template (window._pxAppId, window._pxUuid, meta px-captcha, captcha.js) with the block action a=b instead of the captured a=c. Values made up."
+}

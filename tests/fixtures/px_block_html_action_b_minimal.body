@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="px-captcha">
+    <title>Access to this page has been denied</title>
+</head>
+<body>
+<script>
+    window._pxVid = '';
+    window._pxUuid = '00000000-0000-4000-8000-000000000002';
+    window._pxAppId = 'PXexample1';
+    var pxCaptchaSrc = '//captcha.px-cdn.net/PXexample1/captcha.js?a=b&u=00000000-0000-4000-8000-000000000002&v=&m=0';
+</script>
+</body>
+</html>

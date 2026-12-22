@@ -1,0 +1,31 @@
+name: live check
+
+# Run by hand from the Actions tab. Reads these repository or organization
+# secrets:
+#   IPROYAL_USERNAME, IPROYAL_PASSWORD   residential proxies
+#   IPROYAL_MOBILE_URLS                  optional: comma-separated mobile proxy URLs
+#   IPROYAL_API_TOKEN, IPROYAL_MOBILE_ROTATE_KEYS
+#                                        optional: checks mobile IP rotation
+on:
+  workflow_dispatch:
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt -r requirements-browser.txt
+          python -m playwright install --with-deps chromium
+      - name: Check the proxies, the client and the browser through IPRoyal
+        env:
+          IPROYAL_USERNAME: ${{ secrets.IPROYAL_USERNAME }}
+          IPROYAL_PASSWORD: ${{ secrets.IPROYAL_PASSWORD }}
+          IPROYAL_MOBILE_URLS: ${{ secrets.IPROYAL_MOBILE_URLS }}
+          IPROYAL_API_TOKEN: ${{ secrets.IPROYAL_API_TOKEN }}
+          IPROYAL_MOBILE_ROTATE_KEYS: ${{ secrets.IPROYAL_MOBILE_ROTATE_KEYS }}
+        run: python scripts/live_check.py

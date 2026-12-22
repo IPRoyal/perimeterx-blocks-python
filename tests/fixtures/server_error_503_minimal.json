@@ -1,0 +1,7 @@
+{
+  "status": 503,
+  "headers": {
+    "Content-Type": "text/plain"
+  },
+  "source": "Hand-built: a 503 with no Retry-After."
+}

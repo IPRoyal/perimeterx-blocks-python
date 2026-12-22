@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html"
+  },
+  "source": "Hand-built: a page whose content is added by JavaScript after load, for the browser tests."
+}
